@@ -1,1 +1,0 @@
-<script>window.APP = <?= json_encode(['user' => user() ? ['name' => user()['name'], 'role' => user()['role']] : null, 'stats' => site_stats()], JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
